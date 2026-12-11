@@ -1,0 +1,1 @@
+transformers>=4.38.0\nPillow>=10.0.0\ntorch>=2.1.0\n
